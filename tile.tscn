@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://dlc5lpax6k4ri"]
+
+[ext_resource type="Script" uid="uid://b1i802x5lmvwd" path="res://tile.gd" id="1_n3f48"]
+
+[node name="tile" type="Node2D"]
+script = ExtResource("1_n3f48")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 128.0
+offset_bottom = 128.0

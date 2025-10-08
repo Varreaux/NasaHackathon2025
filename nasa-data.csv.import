@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b61y2ecysgmxm"
+
+[deps]
+
+files=["res://nasa-data.ID.translation", "res://nasa-data.Latitude.translation", "res://nasa-data.Longitude.translation", "res://nasa-data.Date.translation", "res://nasa-data.SMAP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation"]
+
+source_file="res://nasa-data.csv"
+dest_files=["res://nasa-data.ID.translation", "res://nasa-data.Latitude.translation", "res://nasa-data.Longitude.translation", "res://nasa-data.Date.translation", "res://nasa-data.SMAP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation", "res://nasa-data.SPL4SMGP.translation"]
+
+[params]
+
+compress=true
+delimiter=0

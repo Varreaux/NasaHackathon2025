@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://cub42duxhohrt"]
+
+[ext_resource type="Script" uid="uid://davweggwxq4eg" path="res://data_loader.gd" id="1_bhwvf"]
+[ext_resource type="PackedScene" uid="uid://dlc5lpax6k4ri" path="res://tile.tscn" id="2_63ult"]
+
+[node name="DataLoader" type="Node"]
+script = ExtResource("1_bhwvf")
+
+[node name="tile" parent="." instance=ExtResource("2_63ult")]
+
+[node name="DateLabel" type="Label" parent="."]
+offset_left = 133.0
+offset_top = 39.0
+offset_right = 173.0
+offset_bottom = 62.0
+
+[node name="MoistureLabel" type="Label" parent="."]
+offset_left = 160.0
+offset_top = 5.0
+offset_right = 200.0
+offset_bottom = 28.0
